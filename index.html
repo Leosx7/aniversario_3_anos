@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rank S+ | Edição Especial 3 Anos (09/12)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --coral: #ff6b8b;
+      --coral-light: #fff0f4;
+      --lavender: #8b7ae8;
+      --lavender-light: #f3f0ff;
+      --gold: #eab308;
+      --paper: #fffdf9;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Nunito', sans-serif;
+      background: linear-gradient(135deg, #fff5f8 0%, #f6f4ff 50%, #fff9f2 100%);
+      color: #2d2638;
+      overflow-x: hidden;
+    }
+
+    .font-handwriting {
+      font-family: 'Caveat', cursive;
+    }
+
+    /* Padrão sutil de caderno pontilhado (Horimiya) */
+    .notebook-bg {
+      background-color: var(--paper);
+      background-image: radial-gradient(#e5d9f2 1.2px, transparent 1.2px);
+      background-size: 20px 20px;
+    }
+
+    /* Polaroid Card */
+    .polaroid {
+      background: #ffffff;
+      padding: 12px 12px 24px 12px;
+      border-radius: 6px;
+      box-shadow: 0 10px 25px -5px rgba(139, 122, 232, 0.16), 0 4px 10px -2px rgba(255, 107, 139, 0.1);
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+      position: relative;
+    }
+
+    .polaroid:hover {
+      transform: translateY(-6px) rotate(0deg) !important;
+      box-shadow: 0 20px 30px -10px rgba(255, 107, 139, 0.25);
+      z-index: 10;
+    }
+
+    .washi-tape {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 84px;
+      height: 22px;
+      background: rgba(255, 107, 139, 0.35);
+      backdrop-filter: blur(2px);
+      border-left: 2px dashed rgba(255,255,255,0.6);
+      border-right: 2px dashed rgba(255,255,255,0.6);
+      z-index: 5;
+    }
+
+    .washi-lavender {
+      background: rgba(139, 122, 232, 0.32);
+      transform: translateX(-50%) rotate(3deg);
+    }
+
+    /* Animação barra Rank S+ (Fuufu Ijou) */
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 15px rgba(255, 107, 139, 0.45); }
+      50% { box-shadow: 0 0 28px rgba(139, 122, 232, 0.7); }
+    }
+
+    .rank-badge-glow {
+      animation: pulseGlow 2.8s infinite ease-in-out;
+    }
+
+    /* Pétalas / Confetes */
+    .petal {
+      position: fixed;
+      top: -20px;
+      pointer-events: none;
+      z-index: 9999;
+      animation: fall linear forwards;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(105vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+
+    .tab-active {
+      background: linear-gradient(135deg, #ff6b8b, #8b7ae8);
+      color: white;
+      box-shadow: 0 6px 16px rgba(255, 107, 139, 0.3);
+    }
+
+    .ticket-cut {
+      background-image: radial-gradient(circle at 0 50%, transparent 10px, white 11px),
+                        radial-gradient(circle at 100% 50%, transparent 10px, white 11px);
+      background-position: left center, right center;
+      background-size: 51% 100%;
+      background-repeat: no-repeat;
+    }
+  </style>
+</head>
+<body class="min-h-screen selection:bg-pink-200 selection:text-pink-900">
+
+  <!-- ==================== TELA 1: TERMINAL DE ACESSO (FUUFU IJOU) ==================== -->
+  <div id="loginScreen" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-gradient-to-br from-[#ffeef3] via-[#f3efff] to-[#fff6ea]">
+    <div class="w-full max-w-md bg-white/90 backdrop-blur-xl rounded-3xl shadow-2xl border border-pink-100 p-7 sm:p-8 text-center relative overflow-hidden">
+      <!-- Topo estilo HUD Fuufu Ijou -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-pink-50 border border-pink-200 text-pink-600 text-xs font-extrabold tracking-wider uppercase mb-4">
+        <span class="w-2 h-2 rounded-full bg-pink-500 animate-ping"></span>
+        Sistema Prático de Casal • v3.0
+      </div>
+
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-800 tracking-tight">
+        Avaliação de <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#ff6b8b] to-[#8b7ae8]">3 Anos</span>
+      </h1>
+      <p class="text-sm text-slate-500 mt-1.5">
+        Status Oficial: <strong class="text-pink-600">09/12/2023 — 09/12/2026</strong>
+      </p>
+
+      <!-- Card de Perfis -->
+      <div class="mt-6 p-4 rounded-2xl bg-gradient-to-r from-pink-50/80 to-purple-50/80 border border-pink-100 flex items-center justify-center gap-4">
+        <div class="text-center">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-tr from-[#ff6b8b] to-[#ff9eb5] text-white flex items-center justify-center text-xl font-extrabold shadow-md">
+            ♥
+          </div>
+          <span id="loginPartnerA" class="block text-xs font-bold text-slate-700 mt-1.5">Você</span>
+        </div>
+
+        <div class="flex flex-col items-center">
+          <span class="text-[10px] font-extrabold uppercase tracking-widest text-purple-500 bg-white px-2.5 py-0.5 rounded-full shadow-sm border border-purple-100">
+            Rank S+
+          </span>
+          <div class="w-12 h-0.5 bg-gradient-to-r from-pink-400 to-purple-400 my-1.5"></div>
+          <span class="text-[11px] font-bold text-slate-400">100%</span>
+        </div>
+
+        <div class="text-center">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-tr from-[#8b7ae8] to-[#b5a8ff] text-white flex items-center justify-center text-xl font-extrabold shadow-md">
+            ★
+          </div>
+          <span id="loginPartnerB" class="block text-xs font-bold text-slate-700 mt-1.5">Meu Amor</span>
+        </div>
+      </div>
+
+      <!-- Campo de Senha -->
+      <form id="loginForm" class="mt-6 space-y-3 text-left">
+        <div>
+          <label class="block text-xs font-bold text-slate-600 uppercase tracking-wider mb-1">
+            Chave de Acesso do Casal
+          </label>
+          <input
+            id="passwordInput"
+            type="text"
+            placeholder="Digite 0912 ou 09/12..."
+            class="w-full px-4 py-3 rounded-xl border border-pink-200 bg-white focus:outline-none focus:ring-2 focus:ring-pink-400 text-center font-bold text-slate-700 tracking-widest text-lg"
+            autocomplete="off"
+          />
+          <p id="passwordHint" class="text-[11px] text-slate-400 mt-1.5 text-center">
+            Dica: Nossa data especial (<span class="font-semibold text-pink-500">0912</span>)
+          </p>
+        </div>
+
+        <p id="loginError" class="hidden text-xs font-bold text-rose-500 text-center bg-rose-50 py-2 rounded-lg">
+          Ops! Chave incorreta. Tente 0912 ou 09/12!
+        </p>
+
+        <button
+          type="submit"
+          class="w-full py-3.5 rounded-xl font-extrabold text-white bg-gradient-to-r from-[#ff6b8b] to-[#8b7ae8] hover:opacity-95 transition shadow-lg shadow-pink-200 cursor-pointer"
+        >
+          Desbloquear Terminal Rank S+
+        </button>
+      </form>
+
+      <button
+        id="quickGuestBtn"
+        type="button"
+        class="mt-3 text-xs font-semibold text-slate-400 hover:text-purple-600 underline cursor-pointer"
+      >
+        Entrar direto para visualizar / editar
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== TELA 2: SISTEMA PRINCIPAL ==================== -->
+  <div id="appShell" class="hidden pb-16">
+    <!-- Navbar Superior -->
+    <header class="sticky top-0 z-30 bg-white/85 backdrop-blur-md border-b border-pink-100">
+      <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#ff6b8b] to-[#8b7ae8] text-white font-extrabold flex items-center justify-center shadow-sm">
+            S+
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-extrabold text-slate-800 text-sm sm:text-base" id="headerCoupleTitle">Nós Dois • 3 Anos</span>
+              <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-100 text-amber-700 border border-amber-200">
+                09/12
+              </span>
+            </div>
+            <p class="text-[11px] text-slate-400 font-medium">Sistema de Avaliação & Memórias</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <!-- Saldo de Pontos -->
+          <div class="px-3 py-1.5 rounded-xl bg-pink-50 border border-pink-200 flex items-center gap-1.5">
+            <span class="text-xs">💎</span>
+            <span id="pointsBalance" class="text-xs sm:text-sm font-extrabold text-pink-600">3.000 pts</span>
+          </div>
+
+          <button
+            onclick="openSettingsModal()"
+            class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-purple-100 text-slate-700 hover:text-purple-700 text-xs font-bold transition cursor-pointer"
+          >
+            ✏️ Editar Nomes
+          </button>
+        </div>
+      </div>
+
+      <!-- Navegação por Abas -->
+      <nav class="max-w-5xl mx-auto px-4 pb-3 flex items-center gap-2 overflow-x-auto no-scrollbar">
+        <button onclick="switchTab('mural')" id="tab-mural" class="tab-active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer">
+          📸 Mural de Momentos
+        </button>
+        <button onclick="switchTab('estante')" id="tab-estante" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-pink-50 whitespace-nowrap transition cursor-pointer">
+          🎬 Nossa Estante (5)
+        </button>
+        <button onclick="switchTab('carta')" id="tab-carta" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-pink-50 whitespace-nowrap transition cursor-pointer">
+          💌 Carta Rank S+
+        </button>
+        <button onclick="switchTab('vales')" id="tab-vales" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-pink-50 whitespace-nowrap transition cursor-pointer">
+          🎟️ Loja de Vales
+        </button>
+        <button onclick="switchTab('temporada4')" id="tab-temporada4" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-pink-50 whitespace-nowrap transition cursor-pointer">
+          ✨ 4ª Temporada (Ano 4)
+        </button>
+      </nav>
+    </header>
+
+    <!-- Banner de Status Rank S+ & Contador Real (09/12/2023) -->
+    <section class="max-w-5xl mx-auto px-4 pt-6">
+      <div class="rounded-3xl bg-white border border-pink-100 shadow-lg shadow-pink-100/50 p-5 sm:p-7 relative overflow-hidden">
+        <div class="absolute -right-10 -top-10 w-44 h-44 rounded-full bg-gradient-to-br from-pink-200/40 to-purple-200/40 blur-2xl pointer-events-none"></div>
+
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="space-y-2">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-50 text-purple-700 border border-purple-200 text-xs font-extrabold">
+              <span>📅 09/12/2023 — 09/12/2026 (3 Anos Juntos)</span>
+            </div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-800">
+              Resultado Final: <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#ff6b8b] to-[#8b7ae8]">Par Perfeito (Rank S+)</span>
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-500 max-w-xl">
+              Avaliação concluída com sucesso após 3 temporadas inteiras de risadas, calls, maratonas e cumplicidade.
+            </p>
+
+            <!-- Barra de Progresso Estilo Fuufu Ijou -->
+            <div class="pt-2 max-w-md">
+              <div class="flex justify-between text-xs font-extrabold mb-1">
+                <span class="text-pink-600">Sincronia do Casal</span>
+                <span class="text-purple-600">3.000 / 3.000 PTS (MAX)</span>
+              </div>
+              <div class="w-full h-3.5 bg-slate-100 rounded-full overflow-hidden p-0.5 border border-pink-100">
+                <div class="h-full rounded-full bg-gradient-to-r from-[#ff6b8b] via-[#c084fc] to-[#8b7ae8] w-full"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contador em Tempo Real desde 09/12/2023 -->
+          <div class="bg-gradient-to-br from-[#fff5f8] to-[#f4f1ff] border border-pink-100 rounded-2xl p-4 text-center shrink-0">
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 block mb-2">
+              Tempo Juntos Desde 09/12/2023
+            </span>
+            <div class="grid grid-cols-4 gap-2 text-center">
+              <div class="bg-white rounded-xl px-2.5 py-2 shadow-sm border border-pink-50">
+                <span id="countDays" class="block text-lg sm:text-xl font-extrabold text-pink-600">1096</span>
+                <span class="text-[10px] font-bold text-slate-400 uppercase">Dias</span>
+              </div>
+              <div class="bg-white rounded-xl px-2.5 py-2 shadow-sm border border-pink-50">
+                <span id="countHours" class="block text-lg sm:text-xl font-extrabold text-purple-600">00</span>
+                <span class="text-[10px] font-bold text-slate-400 uppercase">Horas</span>
+              </div>
+              <div class="bg-white rounded-xl px-2.5 py-2 shadow-sm border border-pink-50">
+                <span id="countMins" class="block text-lg sm:text-xl font-extrabold text-pink-600">00</span>
+                <span class="text-[10px] font-bold text-slate-400 uppercase">Min</span>
+              </div>
+              <div class="bg-white rounded-xl px-2.5 py-2 shadow-sm border border-pink-50">
+                <span id="countSecs" class="block text-lg sm:text-xl font-extrabold text-purple-600">00</span>
+                <span class="text-[10px] font-bold text-slate-400 uppercase">Seg</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTEÚDO DAS ABAS ==================== -->
+    <main class="max-w-5xl mx-auto px-4 pt-6">
+
+      <!-- ABA 1: MURAL DE MOMENTOS (HORIMIYA) -->
+      <section id="view-mural" class="space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="text-lg sm:text-xl font-extrabold text-slate-800">📸 Mural de Polaroids & Memórias</h3>
+            <p class="text-xs text-slate-500">Clique em qualquer foto para trocar por uma foto real de vocês ou editar o texto!</p>
+          </div>
+          <button
+            onclick="addNewPolaroid()"
+            class="px-4 py-2 rounded-xl bg-white border border-pink-200 text-pink-600 hover:bg-pink-50 text-xs font-extrabold shadow-sm transition cursor-pointer"
+          >
+            + Adicionar Polaroid
+          </button>
+        </div>
+
+        <div id="polaroidGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-2">
+          <!-- Renderizado via JS -->
+        </div>
+      </section>
+
+      <!-- ABA 2: NOSSA ESTANTE (EXATAMENTE OS 5 TÍTULOS) -->
+      <section id="view-estante" class="hidden space-y-5">
+        <div>
+          <h3 class="text-lg sm:text-xl font-extrabold text-slate-800">🎬 Nossa Estante Oficial</h3>
+          <p class="text-xs text-slate-500">Os animes, séries e filmes que marcaram nossas maratonas juntos.</p>
+        </div>
+
+        <div id="watchlistGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Renderizado via JS -->
+        </div>
+      </section>
+
+      <!-- ABA 3: CARTA SECRETA RANK S+ -->
+      <section id="view-carta" class="hidden">
+        <div class="max-w-2xl mx-auto">
+          <!-- Envelope Fechado -->
+          <div id="sealedEnvelope" class="notebook-bg rounded-3xl border-2 border-dashed border-pink-300 p-8 sm:p-12 text-center shadow-xl">
+            <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-amber-400 to-yellow-300 text-white flex items-center justify-center text-3xl shadow-lg rank-badge-glow mb-5">
+              💌
+            </div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-pink-500">
+              Recompensa Exclusiva • 09/12
+            </span>
+            <h3 class="text-2xl font-extrabold text-slate-800 mt-1">
+              Carta Secreta dos 3 Anos
+            </h3>
+            <p class="text-sm text-slate-500 mt-2 max-w-md mx-auto">
+              Você desbloqueou o selo máximo de 3 anos juntos. Clique abaixo para romper o lacre e ler sua mensagem.
+            </p>
+            <button
+              onclick="unsealLetter()"
+              class="mt-6 px-7 py-3.5 rounded-2xl font-extrabold text-white bg-gradient-to-r from-[#ff6b8b] to-[#8b7ae8] shadow-lg hover:scale-105 transition cursor-pointer"
+            >
+              ✨ Romper Lacre & Ler Carta
+            </button>
+          </div>
+
+          <!-- Carta Aberta -->
+          <div id="openedLetter" class="hidden notebook-bg rounded-3xl border border-pink-200 p-6 sm:p-10 shadow-xl relative">
+            <div class="flex items-center justify-between border-b border-pink-100 pb-4 mb-5">
+              <div>
+                <span class="text-xs font-extrabold text-pink-500 uppercase tracking-wider">09 de Dezembro • 3 Anos</span>
+                <h3 class="text-xl font-extrabold text-slate-800">Para o Amor da Minha Vida</h3>
+              </div>
+              <button
+                onclick="toggleEditLetter()"
+                id="editLetterBtn"
+                class="px-3 py-1.5 rounded-xl bg-pink-50 text-pink-600 text-xs font-bold hover:bg-pink-100 cursor-pointer"
+              >
+                ✏️ Editar Texto
+              </button>
+            </div>
+
+            <div id="letterDisplay" class="font-handwriting text-2xl sm:text-[27px] leading-relaxed text-slate-700 whitespace-pre-line"></div>
+
+            <textarea
+              id="letterEditor"
+              rows="9"
+              class="hidden w-full p-4 rounded-2xl border border-pink-300 bg-white font-sans text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-pink-400"
+            ></textarea>
+
+            <div class="mt-6 pt-4 border-t border-pink-100 flex items-center justify-between">
+              <span class="text-xs font-bold text-slate-400">Rank S+ • Sincronia Infinita</span>
+              <button
+                onclick="triggerCelebration()"
+                class="px-4 py-2 rounded-xl bg-amber-100 text-amber-800 text-xs font-extrabold hover:bg-amber-200 transition cursor-pointer"
+              >
+                🌸 Jogar Pétalas Novamente
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABA 4: LOJA DE VALES (FUUFU IJOU) -->
+      <section id="view-vales" class="hidden space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="text-lg sm:text-xl font-extrabold text-slate-800">🎟️ Loja de Pontos do Casal</h3>
+            <p class="text-xs text-slate-500">Use seus 3.000 pontos de Rank S+ para resgatar recompensas reais!</p>
+          </div>
+          <button
+            onclick="resetPoints()"
+            class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-slate-500 hover:text-pink-600 text-xs font-bold cursor-pointer"
+          >
+            ↺ Restaurar Pontos
+          </button>
+        </div>
+
+        <div id="vouchersGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Renderizado via JS -->
+        </div>
+
+        <!-- Histórico de Vales Resgatados -->
+        <div id="redeemedSection" class="hidden pt-4">
+          <h4 class="text-sm font-extrabold text-slate-700 mb-3">✅ Seus Tickets Resgatados:</h4>
+          <div id="redeemedList" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        </div>
+      </section>
+
+      <!-- ABA 5: 4ª TEMPORADA (ANO 4) -->
+      <section id="view-temporada4" class="hidden space-y-5">
+        <div class="bg-white rounded-3xl border border-purple-100 p-6 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-purple-600 bg-purple-50 px-2.5 py-1 rounded-full">
+                Em Produção • 2026/2027
+              </span>
+              <h3 class="text-lg sm:text-xl font-extrabold text-slate-800 mt-1.5">
+                ✨ Roteiro da 4ª Temporada (Nosso Ano 4)
+              </h3>
+              <p class="text-xs text-slate-500">Adicione novos animes, séries, dates e metas para vivermos juntos!</p>
+            </div>
+          </div>
+
+          <form id="season4Form" class="flex gap-2 mb-5">
+            <input
+              id="season4Input"
+              type="text"
+              placeholder="Ex: Terminar The Vampire Diaries, fazer noite de sushi..."
+              class="flex-1 px-4 py-2.5 rounded-xl border border-purple-200 text-sm focus:outline-none focus:ring-2 focus:ring-purple-400"
+            />
+            <button
+              type="submit"
+              class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#ff6b8b] to-[#8b7ae8] text-white text-xs sm:text-sm font-extrabold shadow-sm hover:opacity-95 cursor-pointer"
+            >
+              + Adicionar
+            </button>
+          </form>
+
+          <ul id="season4List" class="space-y-2.5">
+            <!-- Renderizado via JS -->
+          </ul>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Rodapé com Exportação de Código Pronto -->
+    <footer class="max-w-5xl mx-auto px-4 mt-12 pt-6 border-t border-pink-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <p>Feito com ♥ para comemorar nossos <strong>3 Anos (09/12)</strong></p>
+      <button
+        onclick="exportStandaloneHTML()"
+        class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-bold shadow-sm transition cursor-pointer"
+      >
+        💾 Exportar / Baixar Código Pronto (.html)
+      </button>
+    </footer>
+  </div>
+
+  <!-- ==================== MODAL: EDITAR PERFIS & SENHA ==================== -->
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-extrabold text-slate-800">⚙️ Personalizar Casal</h3>
+        <button onclick="closeSettingsModal()" class="text-slate-400 hover:text-slate-700 font-bold text-lg cursor-pointer">✕</button>
+      </div>
+
+      <div class="space-y-3 text-sm">
+        <div>
+          <label class="block text-xs font-bold text-slate-500 mb-1">Seu Nome / Apelido</label>
+          <input id="inputNameA" type="text" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 font-semibold" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-500 mb-1">Nome / Apelido Dela</label>
+          <input id="inputNameB" type="text" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 font-semibold" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-500 mb-1">Seu WhatsApp (opcional, para receber os vales)</label>
+          <input id="inputWhatsapp" type="text" placeholder="Ex: 5586999999999" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 font-semibold" />
+        </div>
+      </div>
+
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeSettingsModal()" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-500 hover:bg-slate-100 cursor-pointer">Cancelar</button>
+        <button onclick="saveSettings()" class="px-5 py-2 rounded-xl bg-gradient-to-r from-[#ff6b8b] to-[#8b7ae8] text-white text-xs font-extrabold cursor-pointer">Salvar Alterações</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: EDITAR POLAROID ==================== -->
+  <div id="polaroidModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-extrabold text-slate-800">📸 Editar Memória</h3>
+        <button onclick="closePolaroidModal()" class="text-slate-400 hover:text-slate-700 font-bold text-lg cursor-pointer">✕</button>
+      </div>
+
+      <div class="space-y-3 text-sm">
+        <div>
+          <label class="block text-xs font-bold text-slate-500 mb-1">Escolher Foto do Dispositivo</label>
+          <input id="polaroidFileInput" type="file" accept="image/*" class="w-full text-xs text-slate-500 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-pink-50 file:text-pink-600 hover:file:bg-pink-100" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-500 mb-1">Data / Tag</label>
+          <input id="polaroidDateInput" type="text" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 font-semibold" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-500 mb-1">Legenda da Polaroid</label>
+          <input id="polaroidCaptionInput" type="text" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 font-semibold" />
+        </div>
+      </div>
+
+      <div class="flex justify-between items-center pt-2">
+        <button onclick="deleteCurrentPolaroid()" class="text-xs font-bold text-rose-500 hover:underline cursor-pointer">Excluir Polaroid</button>
+        <div class="flex gap-2">
+          <button onclick="closePolaroidModal()" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-500 hover:bg-slate-100 cursor-pointer">Cancelar</button>
+          <button onclick="savePolaroidEdit()" class="px-5 py-2 rounded-xl bg-pink-500 text-white text-xs font-extrabold cursor-pointer">Salvar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Input oculto para foto rápida -->
+  <script id="appDataScript">
+    // ==================== ESTADO INICIAL DO SISTEMA ====================
+    const DEFAULT_STATE = {
+      nameA: "Você",
+      nameB: "Meu Amor",
+      whatsapp: "",
+      startDate: "2023-12-09T00:00:00",
+      points: 3000,
+      letterText: `Feliz 3 anos para nós dois, meu amor!\n\nDesde o dia 09/12, cada episódio da nossa história se tornou o meu favorito. Se a nossa vida fosse um anime como Horimiya ou Fuufu Ijou, a gente já teria gabaritado o Rank S+ faz tempo — não por perfeição, mas porque cada conversa, cada risada boba e cada maratona ao seu lado faz tudo valer a pena.\n\nObrigado por ser minha melhor companhia, minha parceira de todas as horas e o melhor capítulo da minha vida. Que venha a 4ª temporada e todas as outras pela frente!\n\nEu te amo infinito ♥`,
+      polaroids: [
+        {
+          id: 1,
+          date: "09/12/2023",
+          caption: "Episódio 01: Onde tudo começou ♥",
+          rotate: "-2deg",
+          tape: "pink",
+          img: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          id: 2,
+          date: "Ano 2 • Maratonas",
+          caption: "Nossas noites assistindo anime e fofocando",
+          rotate: "2deg",
+          tape: "lavender",
+          img: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          id: 3,
+          date: "09/12/2026 • 3 Anos",
+          caption: "Rank S+ desbloqueado com sucesso!",
+          rotate: "-1.5deg",
+          tape: "pink",
+          img: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80"
+        }
+      ],
+      watchlist: [
+        {
+          title: "Fuufu Ijou, Koibito Miman.",
+          type: "Anime • Romance",
+          rating: "10/10 • Rank S+",
+          badgeColor: "bg-pink-100 text-pink-700",
+          note: "A inspiração oficial do nosso sistema de casal! Impossível não lembrar da gente."
+        },
+        {
+          title: "Horimiya",
+          type: "Anime • Slice of Life",
+          rating: "10/10 • Conforto",
+          badgeColor: "bg-purple-100 text-purple-700",
+          note: "Nosso romance cotidiano favorito — leve, doce e cheio de momentos que aquecem o coração."
+        },
+        {
+          title: "Sword Art Online",
+          type: "Anime • Aventura & Romance",
+          rating: "10/10 • Épico",
+          badgeColor: "bg-sky-100 text-sky-700",
+          note: "Porque até em outro mundo a gente formaria a melhor dupla."
+        },
+        {
+          title: "The Vampire Diaries",
+          type: "Série • Maratona Atual",
+          rating: "Em Andamento ♥",
+          badgeColor: "bg-rose-100 text-rose-700",
+          note: "Nossa maratona atual cheia de suspense, drama e comentários no meio dos episódios."
+        },
+        {
+          title: "A Era do Gelo",
+          type: "Filmes • Clássico",
+          rating: "10/10 • Risadas",
+          badgeColor: "bg-cyan-100 text-cyan-700",
+          note: "Clássico garantido para rir junto e relaxar."
+        }
+      ],
+      vouchers: [
+        { id: "v1", title: "Escolher o Próximo Anime/Série sem Veto", cost: 800, desc: "Direito absoluto de escolher o que vamos assistir na próxima maratona.", icon: "🎬" },
+        { id: "v2", title: "Noite de Jantar & Lanches Favoritos", cost: 1000, desc: "Cardápio 100% escolhido por você por conta do namorado.", icon: "🍔" },
+        { id: "v3", title: "Maratona VIP com Pausa para Fofocar", cost: 600, desc: "Sessão estendida de The Vampire Diaries ou anime com direito a pausar quantas vezes quiser.", icon: "🍿" },
+        { id: "v4", title: "Vale Date Surpresa Especial", cost: 600, desc: "Um passeio ou encontro planejado especialmente para comemorar nossos 3 anos.", icon: "✨" }
+      ],
+      redeemed: [],
+      season4: [
+        { id: 1, text: "Terminar nossa maratona de The Vampire Diaries juntos", done: false },
+        { id: 2, text: "Comemorar nosso aniversário de 09/12 com um date especial", done: true },
+        { id: 3, text: "Escolher um novo anime de romance para assistir agarradinhos", done: false }
+      ]
+    };
+
+    let state = JSON.parse(localStorage.getItem("couple_rank_s_v3")) || structuredClone(DEFAULT_STATE);
+    let editingPolaroidId = null;
+
+    function saveState() {
+      localStorage.setItem("couple_rank_s_v3", JSON.stringify(state));
+    }
+
+    // ==================== LOGIN ====================
+    document.getElementById("loginForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const val = document.getElementById("passwordInput").value.trim().replace(/\s+/g, "");
+      if (val === "0912" || val === "09/12" || val === "09122023" || val === "09/12/2023") {
+        unlockApp();
+      } else {
+        document.getElementById("loginError").classList.remove("hidden");
+      }
+    });
+
+    document.getElementById("quickGuestBtn").addEventListener("click", unlockApp);
+
+    function unlockApp() {
+      document.getElementById("loginScreen").classList.add("hidden");
+      document.getElementById("appShell").classList.remove("hidden");
+      renderAll();
+      triggerCelebration();
+    }
+
+    // ==================== CONTADOR EM TEMPO REAL (09/12/2023) ====================
+    function updateCounter() {
+      const start = new Date(state.startDate).getTime();
+      const now = Date.now();
+      const diff = Math.max(0, now - start);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / 1000 / 60) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("countDays").textContent = days;
+      document.getElementById("countHours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("countMins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("countSecs").textContent = String(secs).padStart(2, "0");
+    }
+    setInterval(updateCounter, 1000);
+    updateCounter();
+
+    // ==================== NAVEGAÇÃO ENTRE ABAS ====================
+    function switchTab(tabName) {
+      const tabs = ["mural", "estante", "carta", "vales", "temporada4"];
+      tabs.forEach((t) => {
+        document.getElementById(`view-${t}`).classList.toggle("hidden", t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        if (t === tabName) {
+          btn.classList.add("tab-active");
+          btn.classList.remove("text-slate-600", "hover:bg-pink-50");
+        } else {
+          btn.classList.remove("tab-active");
+          btn.classList.add("text-slate-600", "hover:bg-pink-50");
+        }
+      });
+    }
+
+    // ==================== RENDERIZAÇÃO ====================
+    function renderAll() {
+      document.getElementById("loginPartnerA").textContent = state.nameA;
+      document.getElementById("loginPartnerB").textContent = state.nameB;
+      document.getElementById("headerCoupleTitle").textContent = `${state.nameA} & ${state.nameB} • 3 Anos`;
+      document.getElementById("pointsBalance").textContent = `${state.points.toLocaleString("pt-BR")} pts`;
+
+      renderPolaroids();
+      renderWatchlist();
+      renderLetter();
+      renderVouchers();
+      renderSeason4();
+    }
+
+    function renderPolaroids() {
+      const grid = document.getElementById("polaroidGrid");
+      grid.innerHTML = state.polaroids.map((p) => `
+        <div onclick="openPolaroidModal(${p.id})" style="transform: rotate(${p.rotate})" class="polaroid cursor-pointer group">
+          <div class="washi-tape ${p.tape === 'lavender' ? 'washi-lavender' : ''}"></div>
+          <div class="aspect-[4/3] w-full rounded overflow-hidden bg-slate-100 relative">
+            <img src="${p.img}" alt="${p.caption}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute bottom-2 right-2 bg-black/60 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition">
+              ✏️ Trocar foto
+            </span>
+          </div>
+          <div class="pt-3 px-1">
+            <span class="text-[11px] font-extrabold text-pink-500 uppercase tracking-wider">${p.date}</span>
+            <p class="font-handwriting text-2xl text-slate-700 leading-tight mt-0.5">${p.caption}</p>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderWatchlist() {
+      const grid = document.getElementById("watchlistGrid");
+      grid.innerHTML = state.watchlist.map((item) => `
+        <div class="bg-white rounded-2xl border border-pink-100 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full ${item.badgeColor}">
+                ${item.type}
+              </span>
+              <span class="text-xs font-extrabold text-amber-600 bg-amber-50 px-2.5 py-0.5 rounded-full border border-amber-200">
+                ★ ${item.rating}
+              </span>
+            </div>
+            <h4 class="text-base sm:text-lg font-extrabold text-slate-800">${item.title}</h4>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1 leading-relaxed">${item.note}</p>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderLetter() {
+      document.getElementById("letterDisplay").textContent = state.letterText;
+      document.getElementById("letterEditor").value = state.letterText;
+    }
+
+    function unsealLetter() {
+      document.getElementById("sealedEnvelope").classList.add("hidden");
+      document.getElementById("openedLetter").classList.remove("hidden");
+      triggerCelebration();
+    }
+
+    let isEditingLetter = false;
+    function toggleEditLetter() {
+      isEditingLetter = !isEditingLetter;
+      const display = document.getElementById("letterDisplay");
+      const editor = document.getElementById("letterEditor");
+      const btn = document.getElementById("editLetterBtn");
+
+      if (isEditingLetter) {
+        display.classList.add("hidden");
+        editor.classList.remove("hidden");
+        btn.textContent = "💾 Salvar Carta";
+      } else {
+        state.letterText = editor.value;
+        saveState();
+        renderLetter();
+        display.classList.remove("hidden");
+        editor.classList.add("hidden");
+        btn.textContent = "✏️ Editar Texto";
+      }
+    }
+
+    function renderVouchers() {
+      const grid = document.getElementById("vouchersGrid");
+      grid.innerHTML = state.vouchers.map((v) => {
+        const canAfford = state.points >= v.cost;
+        return `
+          <div class="ticket-cut rounded-2xl border border-pink-200 p-5 shadow-sm flex flex-col justify-between gap-4">
+            <div class="flex items-start gap-3">
+              <div class="w-12 h-12 rounded-2xl bg-pink-50 flex items-center justify-center text-2xl shrink-0">
+                ${v.icon}
+              </div>
+              <div>
+                <span class="text-[11px] font-extrabold text-purple-600 uppercase">Custo: ${v.cost} pts</span>
+                <h4 class="font-extrabold text-slate-800 text-sm sm:text-base">${v.title}</h4>
+                <p class="text-xs text-slate-500 mt-1">${v.desc}</p>
+              </div>
+            </div>
+            <button
+              onclick="redeemVoucher('${v.id}')"
+              ${!canAfford ? "disabled" : ""}
+              class="w-full py-2.5 rounded-xl text-xs font-extrabold transition cursor-pointer ${
+                canAfford
+                  ? "bg-gradient-to-r from-[#ff6b8b] to-[#8b7ae8] text-white shadow-sm hover:opacity-95"
+                  : "bg-slate-100 text-slate-400 cursor-not-allowed"
+              }"
+            >
+              ${canAfford ? "🎟️ Resgatar Vale Agora" : "Pontos Insuficientes"}
+            </button>
+          </div>
+        `;
+      }).join("");
+
+      const redeemedSection = document.getElementById("redeemedSection");
+      const redeemedList = document.getElementById("redeemedList");
+      if (state.redeemed.length > 0) {
+        redeemedSection.classList.remove("hidden");
+        redeemedList.innerHTML = state.redeemed.map((r) => {
+          const waMsg = encodeURIComponent(`Oi amor! Acabei de resgatar meu vale no nosso Sistema de 3 Anos (09/12): *${r.title}* 🎟️♥`);
+          const waUrl = state.whatsapp ? `https://wa.me/${state.whatsapp}?text=${waMsg}` : `https://wa.me/?text=${waMsg}`;
+          return `
+            <div class="bg-emerald-50/80 border border-emerald-200 rounded-2xl p-4 flex items-center justify-between gap-3">
+              <div>
+                <span class="text-[10px] font-extrabold text-emerald-700 uppercase">Ticket Ativo • ${r.time}</span>
+                <p class="text-xs sm:text-sm font-extrabold text-slate-800">${r.title}</p>
+              </div>
+              <a href="${waUrl}" target="_blank" class="px-3 py-1.5 rounded-xl bg-emerald-600 text-white text-[11px] font-extrabold shrink-0 hover:bg-emerald-700">
+                Enviar WhatsApp
+              </a>
+            </div>
+          `;
+        }).join("");
+      } else {
+        redeemedSection.classList.add("hidden");
+      }
+    }
+
+    function redeemVoucher(id) {
+      const voucher = state.vouchers.find((v) => v.id === id);
+      if (!voucher || state.points < voucher.cost) return;
+
+      state.points -= voucher.cost;
+      const now = new Date();
+      state.redeemed.unshift({
+        title: voucher.title,
+        time: now.toLocaleDateString("pt-BR")
+      });
+      saveState();
+      renderAll();
+      triggerCelebration();
+    }
+
+    function resetPoints() {
+      state.points = 3000;
+      state.redeemed = [];
+      saveState();
+      renderAll();
+    }
+
+    // ==================== 4ª TEMPORADA ====================
+    document.getElementById("season4Form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const input = document.getElementById("season4Input");
+      const text = input.value.trim();
+      if (!text) return;
+
+      state.season4.push({ id: Date.now(), text, done: false });
+      input.value = "";
+      saveState();
+      renderSeason4();
+    });
+
+    function toggleSeason4Item(id) {
+      const item = state.season4.find((i) => i.id === id);
+      if (item) {
+        item.done = !item.done;
+        saveState();
+        renderSeason4();
+        if (item.done) triggerCelebration();
+      }
+    }
+
+    function removeSeason4Item(id) {
+      state.season4 = state.season4.filter((i) => i.id !== id);
+      saveState();
+      renderSeason4();
+    }
+
+    function renderSeason4() {
+      const list = document.getElementById("season4List");
+      list.innerHTML = state.season4.map((item) => `
+        <li class="flex items-center justify-between gap-3 p-3 rounded-2xl border ${item.done ? "bg-purple-50/60 border-purple-200" : "bg-slate-50/70 border-slate-100"}">
+          <label class="flex items-center gap-3 cursor-pointer flex-1">
+            <input type="checkbox" ${item.done ? "checked" : ""} onchange="toggleSeason4Item(${item.id})" class="w-4 h-4 accent-pink-500 rounded cursor-pointer" />
+            <span class="text-xs sm:text-sm font-semibold ${item.done ? "line-through text-slate-400" : "text-slate-700"}">${item.text}</span>
+          </label>
+          <button onclick="removeSeason4Item(${item.id})" class="text-xs text-slate-400 hover:text-rose-500 font-bold px-2 cursor-pointer">✕</button>
+        </li>
+      `).join("");
+    }
+
+    // ==================== MODAIS DE EDIÇÃO ====================
+    function openSettingsModal() {
+      document.getElementById("inputNameA").value = state.nameA;
+      document.getElementById("inputNameB").value = state.nameB;
+      document.getElementById("inputWhatsapp").value = state.whatsapp;
+      document.getElementById("settingsModal").classList.remove("hidden");
+    }
+
+    function closeSettingsModal() {
+      document.getElementById("settingsModal").classList.add("hidden");
+    }
+
+    function saveSettings() {
+      state.nameA = document.getElementById("inputNameA").value.trim() || "Você";
+      state.nameB = document.getElementById("inputNameB").value.trim() || "Meu Amor";
+      state.whatsapp = document.getElementById("inputWhatsapp").value.replace(/\D/g, "");
+      saveState();
+      renderAll();
+      closeSettingsModal();
+    }
+
+    function openPolaroidModal(id) {
+      const p = state.polaroids.find((item) => item.id === id);
+      if (!p) return;
+      editingPolaroidId = id;
+      document.getElementById("polaroidFileInput").value = "";
+      document.getElementById("polaroidDateInput").value = p.date;
+      document.getElementById("polaroidCaptionInput").value = p.caption;
+      document.getElementById("polaroidModal").classList.remove("hidden");
+    }
+
+    function closePolaroidModal() {
+      document.getElementById("polaroidModal").classList.add("hidden");
+      editingPolaroidId = null;
+    }
+
+    function savePolaroidEdit() {
+      const p = state.polaroids.find((item) => item.id === editingPolaroidId);
+      if (!p) return;
+
+      p.date = document.getElementById("polaroidDateInput").value.trim() || p.date;
+      p.caption = document.getElementById("polaroidCaptionInput").value.trim() || p.caption;
+
+      const fileInput = document.getElementById("polaroidFileInput");
+      if (fileInput.files && fileInput.files[0]) {
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          p.img = e.target.result;
+          saveState();
+          renderPolaroids();
+          closePolaroidModal();
+        };
+        reader.readAsDataURL(fileInput.files[0]);
+      } else {
+        saveState();
+        renderPolaroids();
+        closePolaroidModal();
+      }
+    }
+
+    function deleteCurrentPolaroid() {
+      if (state.polaroids.length <= 1) return;
+      state.polaroids = state.polaroids.filter((item) => item.id !== editingPolaroidId);
+      saveState();
+      renderPolaroids();
+      closePolaroidModal();
+    }
+
+    function addNewPolaroid() {
+      const rotations = ["-2deg", "1.5deg", "-1deg", "2.5deg"];
+      const newP = {
+        id: Date.now(),
+        date: "Novo Momento",
+        caption: "Clique para colocar nossa foto e legenda ♥",
+        rotate: rotations[state.polaroids.length % rotations.length],
+        tape: state.polaroids.length % 2 === 0 ? "pink" : "lavender",
+        img: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=600&q=80"
+      };
+      state.polaroids.push(newP);
+      saveState();
+      renderPolaroids();
+      openPolaroidModal(newP.id);
+    }
+
+    // ==================== EFEITO DE PÉTALAS ====================
+    function triggerCelebration() {
+      const emojis = ["🌸", "✨", "💖", "💮"];
+      for (let i = 0; i < 26; i++) {
+        const el = document.createElement("div");
+        el.className = "petal text-lg sm:text-2xl";
+        el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        el.style.left = Math.random() * 100 + "vw";
+        el.style.animationDuration = 2.5 + Math.random() * 2.5 + "s";
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 5200);
+      }
+    }
+
+    // ==================== EXPORTAR HTML PRONTO COM AS EDIÇÕES ====================
+    function exportStandaloneHTML() {
+      const cloneDoc = document.documentElement.cloneNode(true);
+      const scriptTag = cloneDoc.querySelector("#appDataScript");
+      if (scriptTag) {
+        scriptTag.textContent = scriptTag.textContent.replace(
+          /const DEFAULT_STATE = \{[\s\S]*?\n    \};/,
+          `const DEFAULT_STATE = ${JSON.stringify(state, null, 2)};`
+        );
+      }
+      // Garante que o arquivo baixado abra na tela de login limpa
+      const loginEl = cloneDoc.querySelector("#loginScreen");
+      const appEl = cloneDoc.querySelector("#appShell");
+      if (loginEl) loginEl.classList.remove("hidden");
+      if (appEl) appEl.classList.add("hidden");
+
+      const blob = new Blob(["<!DOCTYPE html>\n" + cloneDoc.outerHTML], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "presente-3-anos-09-12.html";
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    // Inicializa nomes na tela de login
+    document.getElementById("loginPartnerA").textContent = state.nameA;
+    document.getElementById("loginPartnerB").textContent = state.nameB;
+  </script>
+</body>
+</html>
