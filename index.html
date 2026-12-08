@@ -349,6 +349,14 @@
           <p class="text-xs text-slate-500">Os animes, séries e filmes que marcaram nossas maratonas juntos.</p>
         </div>
 
+        <details class="owner-only rounded-2xl border border-pink-200 bg-white p-4"><summary class="cursor-pointer font-bold text-pink-700">+ Adicionar à estante</summary>
+          <form id="watchEntry" class="mt-4 grid gap-3"><label class="grid gap-1 text-sm font-semibold">Título<input name="title" required class="rounded-lg border px-3 py-2" /></label>
+            <label class="grid gap-1 text-sm font-semibold">Categoria<input name="type" placeholder="Anime, série ou filme" required class="rounded-lg border px-3 py-2" /></label>
+            <label class="grid gap-1 text-sm font-semibold">Avaliação<input name="rating" placeholder="Ex.: 10/10 ou Em andamento" class="rounded-lg border px-3 py-2" /></label>
+            <label class="grid gap-1 text-sm font-semibold">Comentário<input name="note"  class="rounded-lg border px-3 py-2" /></label>
+            <button class="justify-self-start rounded-lg bg-pink-600 px-4 py-2 text-sm font-bold text-white">Adicionar à estante</button>
+          </form>
+        </details>
         <div id="watchlistGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <!-- Renderizado via JS -->
         </div>
@@ -431,6 +439,13 @@
           </button>
         </div>
 
+        <details class="owner-only rounded-2xl border border-pink-200 bg-white p-4"><summary class="cursor-pointer font-bold text-pink-700">+ Criar vale</summary>
+          <form id="voucherEntry" class="mt-4 grid gap-3"><label class="grid gap-1 text-sm font-semibold">Nome do vale<input name="title" required class="rounded-lg border px-3 py-2" /></label>
+            <label class="grid gap-1 text-sm font-semibold">Custo em pontos<input name="cost" type="number" min="1" step="1" required class="rounded-lg border px-3 py-2" /></label>
+            <label class="grid gap-1 text-sm font-semibold">Descrição<input name="desc"  class="rounded-lg border px-3 py-2" /></label>
+            <button class="justify-self-start rounded-lg bg-pink-600 px-4 py-2 text-sm font-bold text-white">Criar vale</button>
+          </form>
+        </details>
         <div id="vouchersGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <!-- Renderizado via JS -->
         </div>
@@ -816,6 +831,31 @@
       `).join("");
     }
 
+    function addCatalogEntry(event) {
+      event.preventDefault();
+      if (!ownerReady) return;
+      const form = event.currentTarget;
+      const fields = new FormData(form);
+      const value = name => String(fields.get(name) || "").trim();
+      const title = value("title");
+      if (!title) { form.elements.title.focus(); return; }
+      if (form.id === "watchEntry") {
+        if (!value("type")) { form.elements.type.focus(); return; }
+        state.watchlist.push({title, type:value("type"), rating:value("rating") || "Sem avaliação", note:value("note"), badgeColor:"bg-purple-100 text-purple-700"});
+        renderWatchlist();
+      } else {
+        const cost = Number(value("cost"));
+        if (!Number.isSafeInteger(cost) || cost < 1) return;
+        state.vouchers.push({id:crypto.randomUUID(), title, cost, desc:value("desc"), icon:"🎟️"});
+        renderVouchers();
+      }
+      saveState();
+      form.reset();
+      form.closest("details").open = false;
+    }
+    document.getElementById("watchEntry").addEventListener("submit", addCatalogEntry);
+    document.getElementById("voucherEntry").addEventListener("submit", addCatalogEntry);
+
     function renderWatchlist() {
       const grid = document.getElementById("watchlistGrid");
       grid.innerHTML = state.watchlist.map((item) => `
@@ -823,14 +863,14 @@
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full ${item.badgeColor}">
-                ${item.type}
+                ${escapeText(item.type)}
               </span>
               <span class="text-xs font-extrabold text-amber-600 bg-amber-50 px-2.5 py-0.5 rounded-full border border-amber-200">
-                ★ ${item.rating}
+                ★ ${escapeText(item.rating)}
               </span>
             </div>
-            <h4 class="text-base sm:text-lg font-extrabold text-slate-800">${item.title}</h4>
-            <p class="text-xs sm:text-sm text-slate-500 mt-1 leading-relaxed">${item.note}</p>
+            <h4 class="text-base sm:text-lg font-extrabold text-slate-800">${escapeText(item.title)}</h4>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1 leading-relaxed">${escapeText(item.note)}</p>
           </div>
         </div>
       `).join("");
@@ -880,8 +920,8 @@
               </div>
               <div>
                 <span class="text-[11px] font-extrabold text-purple-600 uppercase">Custo: ${v.cost} pts</span>
-                <h4 class="font-extrabold text-slate-800 text-sm sm:text-base">${v.title}</h4>
-                <p class="text-xs text-slate-500 mt-1">${v.desc}</p>
+                <h4 class="font-extrabold text-slate-800 text-sm sm:text-base">${escapeText(v.title)}</h4>
+                <p class="text-xs text-slate-500 mt-1">${escapeText(v.desc)}</p>
               </div>
             </div>
             <button
